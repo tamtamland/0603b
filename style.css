@@ -86,17 +86,25 @@ h1 {
   align-items: center;
   justify-content: space-between;
 }
+/* ===== ヘッダー：お問い合わせ・無料相談ボタン ===== */
 .contact {
-  padding: 0;
-  padding: 14px 24px;
-  border-radius: 20px;
-  color: #fff;
   display: flex;
-  list-style: none;
-  /* ここから追記 */
-  /* bottom: none; check*/
-  outline: none;
-  cursor: pointer;
+  align-items: center;
+  gap: 16px; /* ボタン同士の間隔 */
+  padding: 14px 24px; /* ヘッダー右端との余白 */
+}
+
+.contact_a,
+.contact_b {
+  display: block;
+  padding: 10px 20px; /* ボタン内側の余白 */
+  border-radius: 6px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap; /* 文字の折り返し防止 */
+  transition: 0.3s; /* hoverを外した時も滑らかに */
 }
 .contact_a {
   display: block;
