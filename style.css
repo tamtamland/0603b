@@ -86,6 +86,7 @@ h1 {
   align-items: center;
   justify-content: space-between;
 }
+
 /* ===== ヘッダー：お問い合わせ・無料相談ボタン ===== */
 .contact {
   display: flex;
@@ -117,15 +118,16 @@ h1 {
   background-color: #f00;
   text-decoration: none;
 }
+/* 変更後：フッターと同じ明るい青に 1201変更*/
 .contact_a:hover {
   background-color: #fff;
 
-  box-shadow: 0px 0px 10px #13386e;
+  box-shadow: 0px 0px 10px #2896d1;
   transform: scale(1.1);
   transition: 0.8s;
 }
 .contact_a:hover {
-  color: #13386e;
+  color: #2896d1;
 }
 .contact_b:hover {
   background-color: #fff;
