@@ -12,7 +12,7 @@ body {
 header h1 {
   font-size: 30px;
   padding: 19px;
-  margin-right: 400px;
+  /* margin-right: 400px; 形が崩れるので*/
 }
 main {
   padding: 30px;
@@ -28,7 +28,8 @@ nav {
 }
 /* 下記に修正 */
 .menu li {
-  width: calc(100vw / 4);
+  /* width: calc(100vw / 4); ←flex: 1;空いている幅をみんなで均等に分け合う*/
+  flex: 1;
   position: relative;
   background-color: #2896d1;
 }
@@ -79,6 +80,11 @@ nav {
 }
 h1 {
   font-size: 40px;
+}
+/* 2. 見出しの大きさを画面幅に合わせて変え、折り返さないようにする */
+.header_top h1 {
+  font-size: clamp(20px, 2.5vw, 40px);
+  white-space: nowrap;
 }
 .header_top {
   background-color: #ff0;
@@ -414,7 +420,7 @@ footer p {
   text-align: center;
 }
 
-@media screen and (max-width: 1258px) {
+@media screen and (max-width: 1400px) {
   .header_contact .time,
   .contact {
     display: none;
@@ -434,6 +440,7 @@ footer p {
 @media (max-width: 768px) {
   nav ul li a {
     font-size: 12px;
+    padding: 10px 6px; /* 左右の余白を少し確保 */
   }
   .submenu li a {
     padding-left: 5px;
@@ -457,14 +464,18 @@ footer p {
     margin: 0 auto;
     text-align: center;
   }
-  .box_a {
-    width: 350px;
 
-    text-align: center;
-  }
+  .box_a,
   .box_b {
-    width: 370px;
+    width: 100%;
     text-align: center;
+    justify-content: space-around; /* 2つを左右に均等に配置 */
+  }
+  .box {
+    flex-direction: column; /* 画像の下に文字を置く */
+  }
+  .box img {
+    width: 120px; /* 画像を小さめに */
   }
 
   .consul h2 {
@@ -477,5 +488,9 @@ footer p {
     display: block;
     max-width: 360px;
     /* footer幅ihSE幅に合わせたら全体の幅がおさまった */
+  }
+  .footer__contact h1 {
+    font-size: 18px;
+    text-align: center;
   }
 }
