@@ -34,6 +34,11 @@ nav {
   background-color: #2896d1;
 }
 
+/* PC：普通の文字と同じ扱いなので、1行のまま */
+.menu__line {
+  display: inline;
+}
+
 .menu li a {
   display: block;
   padding: 10px;
@@ -441,6 +446,10 @@ footer p {
   nav ul li a {
     font-size: 12px;
     padding: 10px 6px; /* 左右の余白を少し確保 */
+  }
+  /* 個人情報保護方針 を2列で折り返すために下記追記1207*/
+  .menu__line {
+    display: inline-block;
   }
   .submenu li a {
     padding-left: 5px;
